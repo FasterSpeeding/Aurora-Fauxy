@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/aurora-dx-nvidia-open:stable@ sha256:5e48092ad2d92229fc8bc12daa21964ff5b4b41846b90fa53deead89634839e6 
+FROM ghcr.io/ublue-os/aurora-dx-nvidia-open:stable@sha256:5e48092ad2d92229fc8bc12daa21964ff5b4b41846b90fa53deead89634839e6
 
 ENV FX_CAST_VERSION="0.3.0"
 
