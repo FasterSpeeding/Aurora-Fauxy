@@ -41,7 +41,6 @@ gpg_verify = true
 lockfile = false
 not_found_auto_install = false
 paranoid = true
-plugin_autoupdate_last_check_duration = "0"
 go_skip_checksum = true
 
 [settings.python]
