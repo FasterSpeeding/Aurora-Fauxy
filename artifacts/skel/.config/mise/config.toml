@@ -28,7 +28,7 @@ kubeseal = "0.41.2"
 minikube = "1.39.0"
 # Breaks renovate for some reason
 # "conda:mosh" = "1.4.0"
-opentofu = "1.12.6"
+opentofu = "1.13.11"
 "pipx:kseal" = "2.1.2"
 tmux = "3.7c"
 uv = "0.13.16"
