@@ -25,7 +25,7 @@ kustomize = "5.8.3"
 k3sup = "0.13.12"
 k9s = "0.60.0"
 kubeseal = "0.41.2"
-minikube = "1.38.1"
+minikube = "1.39.0"
 # Breaks renovate for some reason
 # "conda:mosh" = "1.4.0"
 opentofu = "1.12.6"
