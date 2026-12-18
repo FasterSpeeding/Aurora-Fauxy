@@ -31,7 +31,7 @@ minikube = "1.39.0"
 opentofu = "1.13.11"
 "pipx:kseal" = "2.1.2"
 tmux = "3.8"
-uv = "0.13.17"
+uv = "0.14.0"
 "pipx:yt-dlp" = "2026.12.12"
 
 [settings]
