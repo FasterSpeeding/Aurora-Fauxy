@@ -9,7 +9,7 @@ go = "1.27.5"
 python = "3"
 rust = { version = "1.100.1", components = "rustc,cargo" }
 # CLI tools
-cargo-binstall = "1.30.0"
+cargo-binstall = "1.31.0"
 chezmoi = "2.75.0"
 coder = "2.40.2"
 flux2 = "2.10.2"
